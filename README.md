@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/RitikM-AiDev/google_cracker/tree/master/1929-concatenation-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/RitikM-AiDev/google_cracker/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RitikM-AiDev/google_cracker/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2301-match-substring-after-replacement](https://github.com/RitikM-AiDev/google_cracker/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RitikM-AiDev/google_cracker/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RitikM-AiDev/google_cracker/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RitikM-AiDev/google_cracker/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RitikM-AiDev/google_cracker/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RitikM-AiDev/google_cracker/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/RitikM-AiDev/google_cracker/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2301-match-substring-after-replacement](https://github.com/RitikM-AiDev/google_cracker/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RitikM-AiDev/google_cracker/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RitikM-AiDev/google_cracker/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/RitikM-AiDev/google_cracker/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/RitikM-AiDev/google_cracker/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RitikM-AiDev/google_cracker/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/RitikM-AiDev/google_cracker/tree/master/1844-replace-all-digits-with-characters) |
+| [2301-match-substring-after-replacement](https://github.com/RitikM-AiDev/google_cracker/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/RitikM-AiDev/google_cracker/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/RitikM-AiDev/google_cracker/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Bit Manipulation
@@ -350,4 +353,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/RitikM-AiDev/google_cracker/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RitikM-AiDev/google_cracker/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RitikM-AiDev/google_cracker/tree/master/3882-minimum-xor-path-in-a-grid) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/RitikM-AiDev/google_cracker/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
